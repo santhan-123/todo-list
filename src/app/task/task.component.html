@@ -1,0 +1,7 @@
+<h2>{{ title }}</h2>
+
+<input [(ngModel)]="taskName" placeholder="Enter task" />
+
+<button (click)="addTask()">Add Task</button>
+
+<p>You typed: {{ taskName }}</p>
